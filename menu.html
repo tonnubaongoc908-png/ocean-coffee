@@ -1,0 +1,450 @@
+<!DOCTYPE html><html lang="vi" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thực Đơn — OCEAN COFFEE</title>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- HEADER (identical shell to Coastal Luxury Homepage) -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-3 flex items-center justify-between gap-gutter-lg">
+        <!-- Existing OCEAN COFFEE Standalone Logo (exact project asset) -->
+        <a href="index.html#home" class="flex items-center shrink-0 rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary" aria-label="OCEAN COFFEE Trang chủ">
+          <img src="assets/images/logo.webp" alt="Logo OCEAN COFFEE" class="h-12 md:h-14 w-auto object-contain rounded-sm">
+        </a>
+        <!-- Desktop Navigation -->
+        <nav aria-label="Điều hướng chính" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="index.html#home" class="font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Trang chủ</a>
+          <a href="#our-menu" class="font-label text-label-lg text-light-primary transition-colors duration-state-change ease-state-change hover:text-light-primary-container" data-design-text-token="label-lg" aria-current="page">Thực đơn</a>
+          <a href="about.html" class="font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Giới thiệu</a>
+          <a href="contact.html" class="font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Liên hệ</a>
+        </nav>
+        <!-- Mobile Menu Button -->
+        <div class="md:hidden">
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="mobile-nav-drawer" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+      <!-- Mobile Navigation Panel -->
+      <nav id="mobile-nav-drawer" aria-label="Điều hướng di động" class="hidden md:hidden border-t border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-md">
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="index.html#home" class="font-label text-label-lg text-light-on-surface-variant py-2 px-3 rounded-sm hover:bg-light-surface-container" data-design-text-token="label-lg">Trang chủ</a>
+          <a href="#our-menu" class="font-label text-label-lg text-light-primary py-2 px-3 rounded-sm bg-light-surface-container" data-design-text-token="label-lg" aria-current="page">Thực đơn</a>
+          <a href="about.html" class="font-label text-label-lg text-light-on-surface-variant py-2 px-3 rounded-sm hover:bg-light-surface-container" data-design-text-token="label-lg">Giới thiệu</a>
+          <a href="contact.html" class="font-label text-label-lg text-light-on-surface-variant py-2 px-3 rounded-sm hover:bg-light-surface-container" data-design-text-token="label-lg">Liên hệ</a>
+        </div>
+      </nav>
+    </header>
+    <main id="our-menu" class="flex-1">
+      <!-- MENU PAGE HEADER & CATEGORY NAVIGATION -->
+      <section class="bg-light-surface-container border-b border-light-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col items-center text-center gap-gutter-lg">
+          <div class="max-w-2xl flex flex-col items-center gap-gutter-md">
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+              Thực Đơn Của Chúng Tôi
+            </h1>
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+              Cà phê rang xay thủ công từng mẻ nhỏ, trà thảo mộc thanh mát và các thức uống đặc trưng mang ánh nắng biển, được pha chế cho những buổi sáng thư thái bên bờ sóng.
+            </p>
+          </div>
+          <!-- Category Navigation -->
+          <div role="tablist" aria-label="Danh mục thực đơn" class="flex flex-wrap items-center justify-center gap-gutter-sm pt-gutter-xs">
+            <button type="button" role="tab" aria-selected="true" data-filter="all" class="menu-filter-btn inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 font-label text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">Tất cả</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-filter="coffee" class="menu-filter-btn inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant px-gutter-lg py-2.5 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-secondary-container hover:text-light-on-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">Cà phê</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-filter="tea" class="menu-filter-btn inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant px-gutter-lg py-2.5 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-secondary-container hover:text-light-on-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">Trà</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-filter="signature" class="menu-filter-btn inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant px-gutter-lg py-2.5 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-secondary-container hover:text-light-on-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">Thức uống đặc trưng</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-filter="cold" class="menu-filter-btn inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant px-gutter-lg py-2.5 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-secondary-container hover:text-light-on-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">Thức uống lạnh</span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- FEATURED SIGNATURE DRINK SPOTLIGHT -->
+      <section class="py-section bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="bg-light-surface-container-low rounded-xl border border-light-outline-variant overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-center">
+            <div class="lg:col-span-6 h-72 sm:h-96 lg:h-full bg-light-surface-container overflow-hidden">
+              <img loading="lazy" decoding="async" src="assets/images/img-08.webp" alt="Latte Hoa Hồng Vỏ Sò phủ lớp kem vani ngọc trai" class="w-full h-full object-cover">
+            </div>
+            <div class="lg:col-span-6 p-gutter-lg md:p-gutter-xl flex flex-col items-start gap-gutter-md">
+              <span class="inline-flex items-center gap-2 rounded-full bg-light-secondary-container text-light-on-secondary-container px-4 py-1.5 font-label text-label-md" data-design-text-token="label-md">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+                <span>Thức Uống Đặc Trưng Nổi Bật</span>
+              </span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Latte Hoa Hồng Vỏ Sò
+              </h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+                Lấy cảm hứng từ biểu tượng vỏ sò hồng phấn—espresso đơn nguồn êm dịu hòa quyện cùng nước hoa hồng Damascus hữu cơ, vani Madagascar và lớp kem yến mạch trắng ngọc trai mát lạnh.
+              </p>
+              <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-sm">
+                <span class="font-mono text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">75.000₫</span>
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Phục vụ nóng hoặc đá · Có tùy chọn sữa yến mạch</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- CATEGORY 1: COFFEE -->
+      <section data-category-section="coffee" class="py-section bg-light-surface-container">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Cà Phê
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Hạt Arabica tuyển chọn bền vững, rang từng mẻ nhỏ mang đến hương vị ấm áp bên bờ biển.
+              </p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img loading="lazy" decoding="async" src="assets/images/img-02.webp" alt="Espresso Muối Biển" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Espresso Muối Biển</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Hai shot espresso đậm đà phủ lớp kem muối biển mịn màng, thanh nhẹ.</p>
+                </header>
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">55.000₫</span>
+                  <span class="font-label text-label-md text-light-on-secondary-container bg-light-secondary-container px-3 py-1 rounded-full" data-design-text-token="label-md">Cà phê</span>
+                </div>
+              </div>
+            </article>
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img loading="lazy" decoding="async" src="assets/images/img-12.webp" alt="Cortado Ven Biển" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Cortado Ven Biển</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Tỷ lệ cân bằng giữa espresso đậm vị và sữa đánh mịn trong tách gốm ấm.</p>
+                </header>
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">52.000₫</span>
+                  <span class="font-label text-label-md text-light-on-secondary-container bg-light-secondary-container px-3 py-1 rounded-full" data-design-text-token="label-md">Cà phê</span>
+                </div>
+              </div>
+            </article>
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img loading="lazy" decoding="async" src="assets/images/img-13.webp" alt="Pour Over Nguyên Bản" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Pour Over Nguyên Bản</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Cà phê pha thủ công tôn lên nốt hương cam chanh thanh tao và mật ong.</p>
+                </header>
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">58.000₫</span>
+                  <span class="font-label text-label-md text-light-on-secondary-container bg-light-secondary-container px-3 py-1 rounded-full" data-design-text-token="label-md">Cà phê</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- CATEGORY 2: TEA -->
+      <section data-category-section="tea" class="py-section bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Trà Thảo Mộc &amp; Trái Cây
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Trà lá nguyên bản ủ cùng trái cây chín mọng và hương hoa dịu nhẹ.
+              </p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img loading="lazy" decoding="async" src="assets/images/img-04.webp" alt="Trà Đào San Hô" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Trà Đào San Hô</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Hồng trà ủ lạnh thanh mát hòa cùng đào chín mọng và hoa dâm bụt.</p>
+                </header>
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">59.000₫</span>
+                  <span class="font-label text-label-md text-light-on-tertiary-container bg-light-tertiary-container px-3 py-1 rounded-full" data-design-text-token="label-md">Trà</span>
+                </div>
+              </div>
+            </article>
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img loading="lazy" decoding="async" src="assets/images/img-14.webp" alt="Trà Vải Hoa Hồng" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Trà Vải Hoa Hồng</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Trà ô long thơm dịu kết hợp mật vải ngọt thanh và cánh hoa hồng.</p>
+                </header>
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">62.000₫</span>
+                  <span class="font-label text-label-md text-light-on-tertiary-container bg-light-tertiary-container px-3 py-1 rounded-full" data-design-text-token="label-md">Trà</span>
+                </div>
+              </div>
+            </article>
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img loading="lazy" decoding="async" src="assets/images/img-15.webp" alt="Trà Xanh Lài Sương Biển" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Trà Xanh Lài Sương Biển</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Trà xanh mùa xuân thanh khiết ướp hương hoa lài tươi qua đêm.</p>
+                </header>
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">55.000₫</span>
+                  <span class="font-label text-label-md text-light-on-tertiary-container bg-light-tertiary-container px-3 py-1 rounded-full" data-design-text-token="label-md">Trà</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- CATEGORY 3: SIGNATURE DRINKS -->
+      <section data-category-section="signature" class="py-section bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Thức Uống Đặc Trưng
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Công thức sáng tạo riêng của OCEAN COFFEE với nốt hương ngọc trai, dừa tươi và hoa hồng phấn.
+              </p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img loading="lazy" decoding="async" src="assets/images/img-03.webp" alt="Latte Dừa Ngọc Trai" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Latte Dừa Ngọc Trai</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Sữa dừa mát lạnh kết hợp espresso và những viên trân châu ngọc trai tinh tế.</p>
+                </header>
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">65.000₫</span>
+                  <span class="font-label text-label-md text-light-on-secondary-container bg-light-secondary-container px-3 py-1 rounded-full" data-design-text-token="label-md">Đặc trưng</span>
+                </div>
+              </div>
+            </article>
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img loading="lazy" decoding="async" src="assets/images/img-05.webp" alt="Cold Brew Làn Gió Biển" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Cold Brew Làn Gió Biển</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Cold brew dừa xanh ngọc phủ lớp bọt biển vani bồng bềnh nhẹ tựa mây.</p>
+                </header>
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">75.000₫</span>
+                  <span class="font-label text-label-md text-light-on-secondary-container bg-light-secondary-container px-3 py-1 rounded-full" data-design-text-token="label-md">Đặc trưng</span>
+                </div>
+              </div>
+            </article>
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img loading="lazy" decoding="async" src="assets/images/img-08.webp" alt="Latte Hoa Hồng Vỏ Sò" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Latte Hoa Hồng Vỏ Sò</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Espresso hòa quyện nước hoa hồng hữu cơ, vani và kem yến mạch ngọc trai.</p>
+                </header>
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">75.000₫</span>
+                  <span class="font-label text-label-md text-light-on-secondary-container bg-light-secondary-container px-3 py-1 rounded-full" data-design-text-token="label-md">Đặc trưng</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- CATEGORY 4: COLD DRINKS -->
+      <section data-category-section="cold" class="py-section bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Thức Uống Lạnh
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Những ly thức uống mát lành, sảng khoái cho buổi chiều nắng ấm bên bờ biển.
+              </p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img loading="lazy" decoding="async" src="assets/images/img-09.webp" alt="Cold Brew Cam Vàng Nắng Mai" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Cold Brew Cam Vàng Nắng Mai</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Cà phê ủ lạnh 18 giờ kết hợp cùng cam vàng tươi mọng thanh mát.</p>
+                </header>
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">59.000₫</span>
+                  <span class="font-label text-label-md text-light-on-tertiary-container bg-light-tertiary-container px-3 py-1 rounded-full" data-design-text-token="label-md">Thức uống lạnh</span>
+                </div>
+              </div>
+            </article>
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img loading="lazy" decoding="async" src="assets/images/img-10.webp" alt="Sinh Tố Xoài Kem Dừa" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Sinh Tố Xoài Kem Dừa</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Xoài nhiệt đới chín vàng xay mịn cùng kem dừa béo ngậy dịu nhẹ.</p>
+                </header>
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">69.000₫</span>
+                  <span class="font-label text-label-md text-light-on-tertiary-container bg-light-tertiary-container px-3 py-1 rounded-full" data-design-text-token="label-md">Thức uống lạnh</span>
+                </div>
+              </div>
+            </article>
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img loading="lazy" decoding="async" src="assets/images/img-11.webp" alt="Matcha Biển Đá" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Matcha Biển Đá</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Matcha Uji thượng hạng đánh mịn trên nền sữa yến mạch lạnh và bọt muối biển.</p>
+                </header>
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">65.000₫</span>
+                  <span class="font-label text-label-md text-light-on-tertiary-container bg-light-tertiary-container px-3 py-1 rounded-full" data-design-text-token="label-md">Thức uống lạnh</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- FOOTER (identical shell to Coastal Luxury Homepage) -->
+    <footer id="contact" class="bg-light-surface-container border-t border-light-outline-variant py-section">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-light-outline-variant">
+          <div class="md:col-span-4 flex flex-col gap-gutter-md items-start">
+            <img src="assets/images/logo.webp" alt="Logo OCEAN COFFEE" class="h-14 w-auto object-contain rounded-sm">
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-xs" data-design-text-token="body-md">
+              Quán cà phê ven biển thanh bình, nơi tôn vinh hương vị espresso thủ công, sắc hồng phấn dịu dàng và sự bình yên trước đại dương.
+            </p>
+          </div>
+          <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Ghé Thăm Quán</h3>
+            <div class="flex items-start gap-2 text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">location_on</span>
+              <p class="font-body text-body-md" data-design-text-token="body-md">Biển Thuận An, thành phố Huế.</p>
+            </div>
+          </div>
+          <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Giờ Mở Cửa</h3>
+            <div class="flex items-start gap-2 text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">schedule</span>
+              <div class="flex flex-col">
+                <p class="font-body text-body-md" data-design-text-token="body-md">Mỗi ngày</p>
+                <p class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">06:30 – 22:00</p>
+              </div>
+            </div>
+          </div>
+          <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Liên Hệ &amp; Mạng Xã Hội</h3>
+            <div class="flex flex-col gap-gutter-xs text-light-on-surface-variant">
+              <a href="tel:+15550192834" class="inline-flex items-center gap-2 font-body text-body-md hover:text-light-primary" data-design-text-token="body-md">
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">call</span>
+                <span class="tabular-nums">+84 0762927150</span>
+              </a>
+              <a href="mailto:hello@oceancoffee.com" class="inline-flex items-center gap-2 font-body text-body-md hover:text-light-primary" data-design-text-token="body-md">
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">mail</span>
+                <span>hello@oceancoffee.com</span>
+              </a>
+            </div>
+            <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+              <a href="contact.html" aria-label="Instagram của OCEAN COFFEE" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-primary hover:bg-light-secondary-container hover:text-light-on-secondary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+              </a>
+              <a href="contact.html" aria-label="Facebook của OCEAN COFFEE" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-primary hover:bg-light-secondary-container hover:text-light-on-secondary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">public</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-light-on-surface-variant">
+          <p class="font-body text-body-md" data-design-text-token="body-md">© 2026 OCEAN COFFEE. Bảo lưu mọi quyền.</p>
+          <p class="font-label text-label-md" data-design-text-token="label-md">Cà Phê Ven Biển Tinh Tế</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-toggle');
+    const mobileNav = document.getElementById('mobile-nav-drawer');
+    if (menuBtn && mobileNav) {
+      menuBtn.addEventListener('click', () => {
+        const isHidden = mobileNav.classList.contains('hidden');
+        mobileNav.classList.toggle('hidden');
+        menuBtn.setAttribute('aria-expanded', String(isHidden));
+      });
+      mobileNav.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileNav.classList.add('hidden');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+    const filterButtons = document.querySelectorAll('.menu-filter-btn');
+    const categorySections = document.querySelectorAll('[data-category-section]');
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const selected = btn.getAttribute('data-filter');
+        filterButtons.forEach((b) => {
+          const active = b === btn;
+          b.setAttribute('aria-selected', String(active));
+          b.classList.toggle('bg-light-primary', active);
+          b.classList.toggle('text-light-on-primary', active);
+          b.classList.toggle('bg-light-surface-container-lowest', !active);
+          b.classList.toggle('text-light-on-surface-variant', !active);
+          b.classList.toggle('border', !active);
+          b.classList.toggle('border-light-outline-variant', !active);
+        });
+        categorySections.forEach((sec) => {
+          const cat = sec.getAttribute('data-category-section');
+          if (selected === 'all' || cat === selected) {
+            sec.classList.remove('hidden');
+          } else {
+            sec.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+</body></html>
